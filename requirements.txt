@@ -1,0 +1,6 @@
+mysql-connector-python
+PyJWT
+tabulate
+python-dotenv
+python-dateutil
+pytest
